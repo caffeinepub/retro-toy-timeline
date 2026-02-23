@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Retro toy palette - light mode */
+    --background: 0.98 0.01 95;
+    --foreground: 0.20 0.05 280;
+    --card: 0.96 0.02 95;
+    --card-foreground: 0.20 0.05 280;
+    --popover: 0.98 0.01 95;
+    --popover-foreground: 0.20 0.05 280;
+    --primary: 0.72 0.25 350;
+    --primary-foreground: 0.98 0.01 350;
+    --secondary: 0.75 0.18 195;
+    --secondary-foreground: 0.98 0.01 195;
+    --muted: 0.92 0.02 280;
+    --muted-foreground: 0.50 0.05 280;
+    --accent: 0.88 0.20 95;
+    --accent-foreground: 0.25 0.05 95;
+    --destructive: 0.65 0.28 15;
+    --destructive-foreground: 0.98 0.01 15;
+    --border: 0.85 0.08 280;
+    --input: 0.90 0.05 280;
+    --ring: 0.72 0.25 350;
+    --chart-1: 0.72 0.25 350;
+    --chart-2: 0.75 0.18 195;
+    --chart-3: 0.88 0.20 95;
+    --chart-4: 0.65 0.28 330;
+    --chart-5: 0.78 0.22 45;
+    
+    /* Decade gradient colors */
+    --decade-80s-start: 0.78 0.22 45;
+    --decade-80s-end: 0.72 0.25 350;
+    --decade-90s-start: 0.65 0.28 330;
+    --decade-90s-end: 0.75 0.18 195;
+    --decade-00s-start: 0.75 0.18 195;
+    --decade-00s-end: 0.88 0.20 95;
+    --decade-10s-start: 0.88 0.20 95;
+    --decade-10s-end: 0.78 0.22 120;
+    --decade-20s-start: 0.78 0.22 120;
+    --decade-20s-end: 0.72 0.25 350;
+  }
+
+  .dark {
+    /* Retro toy palette - dark mode */
+    --background: 0.15 0.05 280;
+    --foreground: 0.96 0.02 95;
+    --card: 0.20 0.06 280;
+    --card-foreground: 0.96 0.02 95;
+    --popover: 0.18 0.06 280;
+    --popover-foreground: 0.96 0.02 95;
+    --primary: 0.78 0.28 350;
+    --primary-foreground: 0.15 0.05 350;
+    --secondary: 0.80 0.20 195;
+    --secondary-foreground: 0.15 0.05 195;
+    --muted: 0.25 0.05 280;
+    --muted-foreground: 0.65 0.05 280;
+    --accent: 0.90 0.22 95;
+    --accent-foreground: 0.15 0.05 95;
+    --destructive: 0.70 0.30 15;
+    --destructive-foreground: 0.96 0.02 15;
+    --border: 0.30 0.08 280;
+    --input: 0.25 0.06 280;
+    --ring: 0.78 0.28 350;
+    --chart-1: 0.78 0.28 350;
+    --chart-2: 0.80 0.20 195;
+    --chart-3: 0.90 0.22 95;
+    --chart-4: 0.70 0.30 330;
+    --chart-5: 0.82 0.24 45;
+    
+    /* Decade gradient colors - darker variants */
+    --decade-80s-start: 0.82 0.24 45;
+    --decade-80s-end: 0.78 0.28 350;
+    --decade-90s-start: 0.70 0.30 330;
+    --decade-90s-end: 0.80 0.20 195;
+    --decade-00s-start: 0.80 0.20 195;
+    --decade-00s-end: 0.90 0.22 95;
+    --decade-10s-start: 0.90 0.22 95;
+    --decade-10s-end: 0.82 0.24 120;
+    --decade-20s-start: 0.82 0.24 120;
+    --decade-20s-end: 0.78 0.28 350;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+  }
+  
+  .decade-gradient-80s {
+    background: linear-gradient(135deg, oklch(var(--decade-80s-start)), oklch(var(--decade-80s-end)));
+  }
+  
+  .decade-gradient-90s {
+    background: linear-gradient(135deg, oklch(var(--decade-90s-start)), oklch(var(--decade-90s-end)));
+  }
+  
+  .decade-gradient-00s {
+    background: linear-gradient(135deg, oklch(var(--decade-00s-start)), oklch(var(--decade-00s-end)));
+  }
+  
+  .decade-gradient-10s {
+    background: linear-gradient(135deg, oklch(var(--decade-10s-start)), oklch(var(--decade-10s-end)));
+  }
+  
+  .decade-gradient-20s {
+    background: linear-gradient(135deg, oklch(var(--decade-20s-start)), oklch(var(--decade-20s-end)));
+  }
+}
